@@ -20,7 +20,7 @@ scratch_dir=$(brew --repository "$scratch")
 mkdir -p "$scratch_dir/Casks"
 cp "$cask" "$scratch_dir/Casks/"
 trap 'brew untap --force "$scratch" >/dev/null 2>&1 || true' EXIT
-brew style --cask "$scratch_dir/Casks/${token}.rb"
+brew style --cask "$scratch/${token}"
 
 echo "== download $url"
 dmg=$(mktemp -d)/${name}.dmg
