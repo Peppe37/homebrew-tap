@@ -1,6 +1,6 @@
 cask "notcholino" do
-  version "1.14.0"
-  sha256 "2b03807cc9eba8d7aadf2494614388badc28f253e6814ed3fd1a3787680e5ae9"
+  version "1.15.0"
+  sha256 "bc819b86bbe2e5c4da34c106028352ffd51fd3e188a063ffd910531629e05554"
 
   url "https://github.com/Peppe37/Notcholino/releases/download/v#{version}/Notcholino-#{version}.dmg"
   name "Notcholino"
